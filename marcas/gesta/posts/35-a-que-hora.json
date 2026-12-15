@@ -1,0 +1,18 @@
+{
+  "id": "35-a-que-hora",
+  "fecha": "2026-12-28",
+  "hora": "19:00",
+  "pilar": "problema",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Day sheet",
+    "titulo": [
+      "¿A qué hora",
+      "era la",
+      "citación?"
+    ],
+    "destacar": 2,
+    "bajada": "La pregunta que se hace veinte veces por fecha, contestada en el day sheet."
+  },
+  "caption": "\"¿A qué hora era la citación?\" Una vez por integrante, en cada fecha.\n\nEn Gesta Manager la respuesta está en el day sheet: la citación, la prueba de sonido, las puertas y el show. Si algo cambia, el equipo recibe una notificación y la hoja ya está actualizada.\n\n👉 gestamanager.com\n\n#gestamanager #daysheet #tourmanagement #produccion #musicaenvivo"
+}
