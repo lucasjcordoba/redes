@@ -1,0 +1,18 @@
+{
+  "id": "57-quien-tiene-la-clave",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "pilar": "claridad",
+  "plantilla": "declaracion",
+  "visual": {
+    "eyebrow": "/ ACCESOS",
+    "titulo": [
+      "¿Quién tiene",
+      "la clave",
+      "de la web?"
+    ],
+    "destacar": 2,
+    "bajada": "Dominio y accesos a nombre del negocio, no del proveedor."
+  },
+  "caption": "Una pregunta que conviene hacerse antes de que haga falta: ¿quién tiene la clave del dominio y de la web?\n\nMuchas veces la respuesta es \"el que la hizo\". Y cuando esa persona ya no responde, cambiar un teléfono o renovar el dominio se vuelve un problema.\n\nEn Raudal Dev el dominio se registra a nombre del cliente. La web es del negocio, y el negocio sabe dónde está cada cosa.\n\nraudaldev.com\n\n#paginasweb #dominio #pymes #emprendedores #zonanorte"
+}
