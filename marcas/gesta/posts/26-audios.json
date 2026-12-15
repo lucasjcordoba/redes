@@ -1,0 +1,23 @@
+{
+  "id": "26-audios",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "pilar": "funcion",
+  "plantilla": "lista",
+  "visual": {
+    "etiqueta": "Mensajes",
+    "titulo": [
+      "Mandalo",
+      "por audio"
+    ],
+    "destacar": 1,
+    "items": [
+      "Chat de cada gira con todo el equipo",
+      "Mensajes directos entre dos personas",
+      "Notas de voz",
+      "Fotos y archivos",
+      "Todo separado de tus chats personales"
+    ]
+  },
+  "caption": "Hay cosas que se explican más rápido con un audio. Y está bien.\n\nEn Gesta Manager cada gira tiene su chat, y además hay mensajes directos entre integrantes. Mandás notas de voz, fotos y archivos, y la charla de la gira no se mezcla con la del grupo de la familia.\n\n👉 gestamanager.com\n\n#gestamanager #tourmanagement #produccion #giras #equipo"
+}
