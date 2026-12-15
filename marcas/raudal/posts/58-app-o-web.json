@@ -1,0 +1,32 @@
+{
+  "id": "58-app-o-web",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "pilar": "claridad",
+  "plantilla": "comparacion",
+  "visual": {
+    "eyebrow": "/ ANTES DE ELEGIR",
+    "titulo": [
+      "¿App",
+      "o web?"
+    ],
+    "izquierda": {
+      "titulo": "Web",
+      "items": [
+        "Para que el negocio aparezca.",
+        "Para mostrar, informar y vender.",
+        "Se abre desde cualquier navegador."
+      ]
+    },
+    "derecha": {
+      "titulo": "App",
+      "items": [
+        "Para clientes que vuelven seguido.",
+        "Para usar en la calle o sin señal.",
+        "Si hace falta avisar al celular."
+      ]
+    },
+    "bajada": "La mayoría de los negocios empieza por la web."
+  },
+  "caption": "\"¿Hace falta una app?\" Depende de para qué.\n\nUna web sirve para que el negocio aparezca, para mostrar lo que hace y para recibir consultas o pedidos. Se abre desde cualquier navegador, sin instalar nada.\n\nUna app tiene sentido cuando los clientes la usan seguido, cuando se usa en la calle o sin señal, o cuando hace falta mandar avisos al celular.\n\nRaudal Dev hace las dos. En la primera reunión, sin costo, se ve cuál conviene.\n\nraudaldev.com\n\n#apps #paginasweb #desarrollo #pymes #zonanorte"
+}
