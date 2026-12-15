@@ -1,0 +1,23 @@
+{
+  "id": "33-vuelos-y-autos",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "pilar": "funcion",
+  "plantilla": "lista",
+  "visual": {
+    "etiqueta": "Traslados",
+    "titulo": [
+      "Cada viaje,",
+      "en su fecha"
+    ],
+    "destacar": 1,
+    "items": [
+      "Vuelos de la gira",
+      "Autos y traslados",
+      "Hoteles de cada fecha",
+      "Rooming list que se genera sola",
+      "Todo visible para el equipo"
+    ]
+  },
+  "caption": "¿A qué hora sale el vuelo? ¿Quién maneja la combi? ¿En qué hotel paramos?\n\nEn Gesta Manager los vuelos, los autos y los hoteles se cargan en la gira y en cada fecha. El equipo lo ve desde su celular y la rooming list se arma sola.\n\n👉 gestamanager.com\n\n#gestamanager #tourmanagement #giras #produccion #logistica"
+}
