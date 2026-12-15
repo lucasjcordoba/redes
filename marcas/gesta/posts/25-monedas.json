@@ -1,0 +1,18 @@
+{
+  "id": "25-monedas",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "pilar": "funcion",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Finanzas",
+    "titulo": [
+      "Pesos,",
+      "dólares",
+      "o euros."
+    ],
+    "destacar": 2,
+    "bajada": "Cada show se liquida en su moneda: la fecha en Buenos Aires y la de afuera, en la misma gira."
+  },
+  "caption": "Una gira que pasa por Córdoba, Montevideo y Madrid no se cobra en una sola moneda.\n\nEn Gesta Manager el borderó, los gastos, los per diems y la liquidación de cada show se cargan en pesos, dólares o euros. Cada fecha con sus números, sin convertir todo en una planilla aparte.\n\n👉 gestamanager.com\n\n#gestamanager #tourmanagement #giras #liquidacion #produccion"
+}
