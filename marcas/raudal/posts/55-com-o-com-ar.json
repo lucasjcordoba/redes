@@ -1,0 +1,32 @@
+{
+  "id": "55-com-o-com-ar",
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "pilar": "claridad",
+  "plantilla": "comparacion",
+  "visual": {
+    "eyebrow": "/ DOMINIO",
+    "titulo": [
+      "¿.com",
+      "o .com.ar?"
+    ],
+    "izquierda": {
+      "titulo": ".com.ar",
+      "items": [
+        "Si el negocio vende en Argentina.",
+        "Se registra en NIC Argentina.",
+        "Le dice al cliente: es de acá."
+      ]
+    },
+    "derecha": {
+      "titulo": ".com",
+      "items": [
+        "Si apunta también a otros países.",
+        "Es el más conocido en todo el mundo.",
+        "Suele haber menos nombres libres."
+      ]
+    },
+    "bajada": "Lo importante es que quede a nombre del negocio."
+  },
+  "caption": "Antes de tener la web hay que elegir el dominio: la dirección que se escribe en el navegador.\n\nUn .com.ar dice que el negocio es de acá y se registra en NIC Argentina. Un .com sirve si también apunta a clientes de otros países, aunque es más difícil encontrar el nombre libre.\n\nCualquiera de los dos funciona. Lo que no puede faltar: que el dominio quede registrado a nombre del negocio, y no del proveedor.\n\nraudaldev.com\n\n#dominio #paginasweb #emprendedores #pymes #zonanorte"
+}
