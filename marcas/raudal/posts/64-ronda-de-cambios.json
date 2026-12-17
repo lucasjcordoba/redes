@@ -1,0 +1,18 @@
+{
+  "id": "64-ronda-de-cambios",
+  "fecha": "2026-12-25",
+  "hora": "19:00",
+  "pilar": "proceso",
+  "plantilla": "declaracion",
+  "visual": {
+    "eyebrow": "/ CAMBIOS",
+    "titulo": [
+      "Los cambios,",
+      "en una",
+      "sola lista"
+    ],
+    "destacar": 2,
+    "bajada": "Una ronda incluida: todo junto, de una vez."
+  },
+  "caption": "Cuando la landing está lista, el cliente la revisa y pide lo que quiere cambiar: un texto, una foto, el orden de una sección.\n\nLa landing de Raudal Dev incluye una ronda de cambios. Funciona mejor así: se arma una sola lista con todo lo que haga falta, y se resuelve de una vez antes de publicar.\n\nMenos idas y vueltas, y la web sale antes.\n\nraudaldev.com\n\n#landingpage #paginasweb #emprendedores #pymes #zonanorte"
+}
