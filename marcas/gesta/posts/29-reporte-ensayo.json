@@ -1,0 +1,24 @@
+{
+  "id": "29-reporte-ensayo",
+  "fecha": "2026-12-22",
+  "hora": "19:00",
+  "pilar": "modulo",
+  "plantilla": "lista",
+  "visual": {
+    "etiqueta": "Ensayos",
+    "titulo": [
+      "Lo que pasó",
+      "en el ensayo"
+    ],
+    "destacar": 1,
+    "items": [
+      "Sala, día y horario",
+      "Quiénes confirmaron",
+      "Repertorio que se trabajó",
+      "Equipo que se usó",
+      "Grabaciones",
+      "Reporte en PDF"
+    ]
+  },
+  "caption": "¿Qué temas se pasaron el martes? ¿Quién estaba? ¿Dónde quedó la grabación?\n\nEn Gesta Manager cada ensayo guarda todo: la sala, la convocatoria, el repertorio, el equipo y las grabaciones. Al terminar, el reporte sale en PDF.\n\n👉 gestamanager.com\n\n#gestamanager #ensayos #musicos #produccion #bandas"
+}
