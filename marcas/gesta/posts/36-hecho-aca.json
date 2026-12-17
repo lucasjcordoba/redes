@@ -1,0 +1,18 @@
+{
+  "id": "36-hecho-aca",
+  "fecha": "2026-12-29",
+  "hora": "19:00",
+  "pilar": "presentacion",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Hecho acá",
+    "titulo": [
+      "Hecho para",
+      "producciones",
+      "de acá."
+    ],
+    "destacar": 2,
+    "bajada": "Pensado para Argentina y la región: pesos, dólares o euros, y en castellano."
+  },
+  "caption": "Gesta Manager lo armamos para cómo se trabaja acá: giras con fechas en pesos y en dólares, equipos que se coordinan desde el celular y producciones de música, teatro y rodajes.\n\nWeb, Android y iPhone con la misma cuenta.\n\n👉 gestamanager.com\n\n#gestamanager #produccion #musicaargentina #teatro #giras"
+}
