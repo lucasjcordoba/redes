@@ -1,0 +1,27 @@
+{
+  "id": "67-tres-respuestas",
+  "fecha": "2026-12-28",
+  "hora": "19:00",
+  "pilar": "claridad",
+  "plantilla": "pasos",
+  "visual": {
+    "eyebrow": "/ LO QUE SE BUSCA PRIMERO",
+    "titulo": "Tres respuestas",
+    "pasos": [
+      {
+        "titulo": "Qué hace el negocio",
+        "texto": "En una frase, apenas se abre la página."
+      },
+      {
+        "titulo": "Dónde y cuándo",
+        "texto": "Dirección, zona de cobertura y horarios."
+      },
+      {
+        "titulo": "Cómo contactarlo",
+        "texto": "Un botón de WhatsApp a la vista."
+      }
+    ],
+    "bajada": "Si la web contesta eso, ya cumple."
+  },
+  "caption": "Quien entra a la web de un negocio busca casi siempre lo mismo, y en este orden:\n\n1️⃣ Qué hace, dicho en una frase apenas se abre la página.\n2️⃣ Dónde y cuándo: dirección, zona de cobertura y horarios.\n3️⃣ Cómo contactarlo, con un botón de WhatsApp a la vista.\n\nUna web que contesta esas tres preguntas ya cumple su función. Todo lo demás suma, pero va después.\n\nraudaldev.com\n\n#paginasweb #landingpage #pymes #emprendedores #vicentelopez"
+}
