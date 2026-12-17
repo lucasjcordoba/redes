@@ -1,0 +1,72 @@
+{
+  "id": "61-mitos-apps",
+  "fecha": "2026-12-22",
+  "hora": "19:00",
+  "pilar": "claridad",
+  "diapositivas": [
+    {
+      "plantilla": "declaracion",
+      "visual": {
+        "eyebrow": "/ APLICACIONES",
+        "titulo": [
+          "Tres mitos",
+          "sobre tener",
+          "una app"
+        ],
+        "destacar": 2,
+        "bajada": "Lo que suele frenar la idea, y lo que pasa en realidad."
+      }
+    },
+    {
+      "plantilla": "mito",
+      "visual": {
+        "eyebrow": "/ TRES MITOS",
+        "numero": 1,
+        "mito": [
+          "Una app es sólo para",
+          "empresas grandes."
+        ],
+        "realidad": [
+          "Hay negocios chicos que",
+          "la necesitan: turnos,",
+          "pedidos, socios o",
+          "clientes que vuelven."
+        ]
+      }
+    },
+    {
+      "plantilla": "mito",
+      "visual": {
+        "eyebrow": "/ TRES MITOS",
+        "numero": 2,
+        "mito": [
+          "Hay que hacer una",
+          "para cada celular."
+        ],
+        "realidad": [
+          "Se puede desarrollar",
+          "una sola app para",
+          "Android y iPhone."
+        ]
+      }
+    },
+    {
+      "plantilla": "mito",
+      "visual": {
+        "eyebrow": "/ TRES MITOS",
+        "numero": 3,
+        "mito": [
+          "Si hay app, la web",
+          "ya no hace falta."
+        ],
+        "realidad": [
+          "La web sigue siendo",
+          "donde el negocio",
+          "aparece y lo conocen",
+          "por primera vez."
+        ]
+      }
+    }
+  ],
+  "caption": "Tres ideas que suelen frenar la decisión de tener una app, y lo que pasa en realidad 👉\n\n1️⃣ \"Es para empresas grandes.\" Hay negocios chicos que la necesitan: para turnos, pedidos, socios o clientes que vuelven todas las semanas.\n\n2️⃣ \"Hay que hacer una para cada celular.\" Se puede desarrollar una sola aplicación que funcione en Android y en iPhone.\n\n3️⃣ \"Con la app ya no hace falta la web.\" La web sigue siendo el lugar donde el negocio aparece y donde lo conocen por primera vez.\n\nEn la primera reunión, sin costo, se ve si conviene una app, una web o las dos.\n\nraudaldev.com\n\n#apps #desarrollo #emprendedores #pymes #zonanorte"
+}
