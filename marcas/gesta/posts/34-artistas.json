@@ -1,0 +1,18 @@
+{
+  "id": "34-artistas",
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "pilar": "audiencia",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Artistas",
+    "titulo": [
+      "Dónde,",
+      "cuándo",
+      "y a qué hora."
+    ],
+    "destacar": 2,
+    "bajada": "El artista entra con su cuenta y ve sus fechas, su hoja del día y su viaje."
+  },
+  "caption": "Al artista le alcanza con saber dónde tiene que estar, cuándo y a qué hora.\n\nEn Gesta Manager cada rol ve lo suyo: el artista entra con su cuenta y encuentra sus fechas, el day sheet y los traslados.\n\n👉 gestamanager.com\n\n#gestamanager #artistas #musicaenvivo #produccion #giras"
+}
