@@ -1,0 +1,18 @@
+{
+  "id": "62-vacaciones",
+  "fecha": "2026-12-23",
+  "hora": "19:00",
+  "pilar": "dolor",
+  "plantilla": "declaracion",
+  "visual": {
+    "eyebrow": "/ VACACIONES",
+    "titulo": [
+      "Cerrado",
+      "por vacaciones.",
+      "Abierto en la web."
+    ],
+    "destacar": 2,
+    "bajada": "Las consultas de enero siguen llegando."
+  },
+  "caption": "En enero muchos negocios cierran unos días. Las consultas, en cambio, no se toman vacaciones.\n\nSin web, quedan sin respuesta en un chat que nadie mira. Con una web, el cliente ve cuándo se vuelve a abrir, qué se ofrece y deja su consulta por el formulario, que llega por mail.\n\nA la vuelta, las consultas están ordenadas y completas, listas para contestar.\n\nraudaldev.com\n\n#vacaciones #paginasweb #pymes #emprendedores #vicentelopez"
+}
