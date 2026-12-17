@@ -1,0 +1,18 @@
+{
+  "id": "59-inventario",
+  "fecha": "2026-12-20",
+  "hora": "19:00",
+  "pilar": "dolor",
+  "plantilla": "declaracion",
+  "visual": {
+    "eyebrow": "/ CIERRE DE AÑO",
+    "titulo": [
+      "El inventario",
+      "de fin de año,",
+      "a mano"
+    ],
+    "destacar": 1,
+    "bajada": "Contar, anotar y comparar con una planilla vieja."
+  },
+  "caption": "Fin de año: hay que contar lo que hay. Se cuenta, se anota en un papel y después se compara con una planilla que alguien dejó de actualizar en agosto.\n\nLa diferencia aparece, pero nadie sabe de dónde salió.\n\nCon un sistema de gestión, cada entrada y cada venta descuentan el stock en el momento. El inventario de fin de año deja de ser una sorpresa y pasa a ser un control.\n\nraudaldev.com\n\n#stock #gestion #pymes #comercio #zonanorte"
+}
