@@ -1,0 +1,18 @@
+{
+  "id": "24-convocatoria",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "pilar": "modulo",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Ensayos",
+    "titulo": [
+      "¿Quién viene",
+      "al ensayo?",
+      "Ya lo sabés."
+    ],
+    "destacar": 2,
+    "bajada": "La convocatoria sale desde Gesta y cada uno confirma si va."
+  },
+  "caption": "\"¿Mañana venís?\" mensaje por mensaje, y la lista de quién confirma anotada en otro lado.\n\nEn el módulo de ensayos de Gesta Manager armás el ensayo con su sala, convocás al equipo y cada uno confirma desde su celular. Ves quién viene antes de llegar a la sala.\n\nY en el mismo ensayo quedan el repertorio, el equipo y las grabaciones.\n\n👉 gestamanager.com\n\n#gestamanager #ensayos #musicos #produccion #bandas"
+}
