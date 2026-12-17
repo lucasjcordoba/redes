@@ -1,0 +1,18 @@
+{
+  "id": "65-donde-quedan",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "pilar": "dolor",
+  "plantilla": "frase",
+  "visual": {
+    "eyebrow": "/ CÓMO LLEGAR",
+    "frase": [
+      "¿Dónde",
+      "quedan",
+      "exactamente?"
+    ],
+    "destacar": 2,
+    "bajada": "Una dirección en una foto no abre el mapa."
+  },
+  "caption": "\"¿Dónde quedan exactamente?\" \"¿Hay estacionamiento?\" \"¿Es a la calle o adentro de una galería?\"\n\nCuando la dirección está en una foto o en un posteo viejo, el cliente pregunta, o directamente no va.\n\nEn una web la dirección está escrita, abre el mapa con un toque y puede sumar cómo llegar. Una pregunta menos y una visita más.\n\nraudaldev.com\n\n#comercio #paginasweb #pymes #vicentelopez #zonanorte"
+}
