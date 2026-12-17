@@ -1,0 +1,18 @@
+{
+  "id": "28-cierre-merch",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "pilar": "modulo",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Merch",
+    "titulo": [
+      "Terminó",
+      "el show.",
+      "La caja cierra."
+    ],
+    "destacar": 2,
+    "bajada": "Ventas por medio de pago y cierre del puesto en PDF, fecha por fecha."
+  },
+  "caption": "Termina el show y en el puesto de merch empieza la cuenta: cuánto se vendió, en efectivo y en transferencia, y cuánto stock queda.\n\nEn Gesta Manager cada fecha tiene su puesto de venta. Las ventas se cargan por medio de pago y el cierre sale en PDF.\n\nY el catálogo tiene sus precios, su stock y sus costos.\n\n👉 gestamanager.com\n\n#gestamanager #merch #musicaenvivo #produccion #bandas"
+}
