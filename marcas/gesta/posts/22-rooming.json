@@ -1,0 +1,18 @@
+{
+  "id": "22-rooming",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "pilar": "funcion",
+  "plantilla": "declaracion",
+  "visual": {
+    "etiqueta": "Hoteles",
+    "titulo": [
+      "La rooming",
+      "list se arma",
+      "sola."
+    ],
+    "destacar": 2,
+    "bajada": "Cargás los hoteles de cada fecha y la rooming list sale del sistema, sin armarla a mano."
+  },
+  "caption": "Armar la rooming list a mano, mandarla al hotel y rehacerla cuando alguien cambia de habitación. Un clásico de cada gira.\n\nEn Gesta Manager cargás los hoteles de cada fecha y la rooming list se genera sola.\n\nY en la misma fecha están los vuelos y los autos.\n\n👉 gestamanager.com\n\n#gestamanager #tourmanagement #roominglist #giras #produccion"
+}
