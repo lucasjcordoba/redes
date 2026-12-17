@@ -1,0 +1,17 @@
+{
+  "id": "63-feliz-navidad",
+  "fecha": "2026-12-24",
+  "hora": "19:00",
+  "pilar": "presentacion",
+  "plantilla": "declaracion",
+  "visual": {
+    "eyebrow": "/ FELICES FIESTAS",
+    "titulo": [
+      "Feliz",
+      "Navidad"
+    ],
+    "destacar": 1,
+    "bajada": "Gracias a cada negocio que confió en Raudal Dev este año."
+  },
+  "caption": "Raudal Dev les desea una muy feliz Navidad a los clientes, a los negocios de la zona y a quienes siguen esta cuenta.\n\nGracias por la confianza de este año. Que estas fiestas sean para descansar y compartir.\n\nRaudal Dev\n\nraudaldev.com\n\n#felicesfiestas #navidad #vicentelopez #zonanorte #pymes"
+}
